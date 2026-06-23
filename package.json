@@ -1,0 +1,19 @@
+{
+  "name": "admin-web",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "devDependencies": {
+    "nuxt": "3.9.0"
+  },
+  "dependencies": {
+    "mongodb": "^6.3.0"
+  }
+}
